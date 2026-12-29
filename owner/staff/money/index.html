@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Деньги — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/" aria-current="page">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main">
+      <h1>Деньги</h1>
+      <a class="cash-verdict cash-link minus" href="/gde-moy-gruz-demo/owner/staff/money/plan/"><span class="quiet">Хватит ли денег</span><b>Не хватит 40 500 ₸</b><span>Деньги кончатся 31 декабря, а 1 января не будет хватать 40 500 ₸. Даже если грузы будут приходить как обычно.</span></a>
+      <dl class="compare money-tiles">
+        <div><dt>Приняли сегодня</dt><dd>20 000 ₸</dd><dd class="quiet small">Наличные 15 000 ₸, Kaspi 5 000 ₸</dd></div>
+        <div><dt>Выдали в долг</dt><dd>7 500 ₸</dd><dd class="quiet small">2 груза</dd></div>
+        <div><dt>Ждём при выдаче</dt><dd>306 500 ₸</dd><dd class="quiet small">35 грузов</dd></div>
+      </dl>
+      
+      <p class="quiet">Новая цена ждёт ответа клиента: 2 груза. Согласятся все — «Ждём при выдаче» вырастет на 10 000 ₸.</p>
+      <div class="today-grid">
+        <div><section class="block" id="debts">
+          <div class="title-row"><h2>Долги</h2><a class="button" href="/gde-moy-gruz-demo/owner/staff/money/debts.xlsx" download>Excel</a></div>
+          <ul class="cargo-list"><li class="cargo-row">
+                <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/53/#pay">
+                  <b>5 000 ₸</b>
+                  <span>Нурлан Беков, груз 1003</span>
+                  <span class="quiet">Семей, выдан 24 декабря, 5 дней назад</span>
+                </a>
+                <div class="row-actions"><a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201003%20%D0%B2%D1%8B%D0%B4%D0%B0%D0%BB%D0%B8%2024%C2%A0%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%8C%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C%205%C2%A0000%C2%A0%E2%82%B8.%20%D0%95%D1%81%D0%BB%D0%B8%20%D1%83%D0%B6%D0%B5%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D0%BB%D0%B8%2C%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8C%D1%82%D0%B5%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%BE%20%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5.%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FOp409gfjjtDsPK2LG-h-J_2_" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/53/notify" data-with="" data-number="1003" aria-label="Написать в WhatsApp. Груз 1003">WhatsApp</a></div>
+              </li><li class="cargo-row">
+                <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/58/#pay">
+                  <b>2 500 ₸</b>
+                  <span>Гульнара Абенова, груз 1008</span>
+                  <span class="quiet">Усть-Каменогорск, выдан 25 декабря, 4 дня назад</span>
+                </a>
+                <div class="row-actions"><a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201008%20%D0%B2%D1%8B%D0%B4%D0%B0%D0%BB%D0%B8%2025%C2%A0%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F%2C%20%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%8C%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C%202%C2%A0500%C2%A0%E2%82%B8.%20%D0%95%D1%81%D0%BB%D0%B8%20%D1%83%D0%B6%D0%B5%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D0%BB%D0%B8%2C%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8C%D1%82%D0%B5%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%BE%20%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5.%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FtGEkUvkOel3WW6dU84cBr5W6" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/58/notify" data-with="" data-number="1008" aria-label="Написать в WhatsApp. Груз 1008">WhatsApp</a></div>
+              </li></ul>
+        </section></div>
+        <div><section class="block">
+          <h2>Оплаты за неделю</h2>
+          <div class="table-wrap"><table>
+            <thead><tr><th>День</th><th class="num">Наличные</th><th class="num">Kaspi</th><th class="num">На счёт</th><th class="num">Всего</th></tr></thead>
+            <tbody><tr><td class="nowrap">29 декабря</td><td class="num nowrap">15 000</td><td class="num nowrap">5 000</td><td class="num nowrap">—</td><td class="num nowrap"><b>20 000</b></td></tr><tr><td class="nowrap">25 декабря</td><td class="num nowrap">7 500</td><td class="num nowrap">—</td><td class="num nowrap">—</td><td class="num nowrap"><b>7 500</b></td></tr><tr><td class="nowrap">24 декабря</td><td class="num nowrap">12 500</td><td class="num nowrap">15 000</td><td class="num nowrap">—</td><td class="num nowrap"><b>27 500</b></td></tr><tr><td class="nowrap">23 декабря</td><td class="num nowrap">15 000</td><td class="num nowrap">2 500</td><td class="num nowrap">—</td><td class="num nowrap"><b>17 500</b></td></tr></tbody>
+          </table></div>
+          <p class="quiet small">Суммы в тенге</p>
+        </section></div>
+      </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Груз 1015 — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/trips/18/#c65">← Рейс 213</a>
+      <header class="trip-title">
+        <h1>Груз 1015</h1>
+        <p class="trip-status">В пути</p>
+        <p class="marks"><span class="mark">Задержка: сломалась машина</span></p>
+      </header>
+      <dl class="facts">
+        <div><dt>Клиент</dt><dd>Бауржан Алиев</dd></div>
+        <div><dt>Телефон</dt><dd class="nowrap">+7 700 000 10 15</dd></div>
+        <div><dt>Город</dt><dd>Тараз</dd></div>
+        <div><dt>Число мест</dt><dd>2</dd></div>
+        
+        
+        
+        
+        <div><dt>Ждём</dt><dd>30 декабря</dd></div>
+      </dl>
+      <section class="block pay" id="pay">
+    <div class="title-row"><h2>К оплате 5 000 ₸</h2><a class="button" href="/gde-moy-gruz-demo/owner/staff/cargos/65/price/">Новая цена</a></div>
+    
+    
+    
+    <details><summary>Принять оплату заранее</summary><form method="post" action="/staff/cargos/65/pay" class="stack"><input type="hidden" name="_csrf" value="">
+    
+  <div class="field">
+    <label for="f-amount">Сколько заплатил, ₸</label>
+    <input id="f-amount" name="amount" value="5000" inputmode="numeric" autocomplete="off" maxlength="20" required>
+    
+  </div>
+    <fieldset class="methods"><legend>Как заплатил</legend><label class="option"><input type="radio" name="method" value="cash" required><span>Наличные</span></label><label class="option"><input type="radio" name="method" value="kaspi" required><span>Kaspi</span></label><label class="option"><input type="radio" name="method" value="bank" required><span>На счёт</span></label></fieldset>
+    <button class="button primary big" type="submit">Принять оплату</button></form></details>
+  </section>
+      <div class="trip-actions">
+        
+        <a class="button primary big" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201015%20%D0%B7%D0%B0%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F%3A%20%D1%81%D0%BB%D0%BE%D0%BC%D0%B0%D0%BB%D0%B0%D1%81%D1%8C%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0.%20%D0%A2%D0%B5%D0%BF%D0%B5%D1%80%D1%8C%20%D0%B6%D0%B4%D1%91%D0%BC%2030%C2%A0%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F.%20%D0%93%D0%B4%D0%B5%20%D0%B3%D1%80%D1%83%D0%B7%20%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FILYGwHwP-qw2K4TCo1CiA_ZA" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/65/notify" data-number="1015">Написать в WhatsApp</a>
+        <div class="pair tight">
+          <form method="post" action="/staff/cargos/65/mark"><input type="hidden" name="_csrf" value=""><button class="button  big" name="mark" value="missing" type="submit">Не найден</button></form>
+          <form method="post" action="/staff/cargos/65/mark"><input type="hidden" name="_csrf" value=""><button class="button  big" name="mark" value="damaged" type="submit">Повреждён</button></form>
+        </div>
+      </div>
+      <p class="links"><a class="link" href="/gde-moy-gruz-demo/owner/staff/cargos/65/edit/">Исправить данные</a> <a class="link" href="/gde-moy-gruz-demo/owner/staff/trips/18/move/">Перенести в другой рейс</a> <a class="link" href="/gde-moy-gruz-demo/owner/staff/cargos/65/labels/">Наклейки с QR</a> <a class="link" href="/gde-moy-gruz-demo/t/ILYGwHwP-qw2K4TCo1CiA_ZA/" target="_blank" rel="noopener">Как видит клиент</a></p>
+      <details class="block history" open><summary>История</summary>
+    <ol><li><p>Задержка до 30 декабря. сломалась машина</p><p class="quiet">28 декабря, 11:35, Склад</p></li><li><p>Груз 1015: В пути</p><p class="quiet">26 декабря, 16:35, Склад</p></li><li><p>Груз 1015: Погружен</p><p class="quiet">26 декабря, 14:35, Склад</p></li><li><p>Добавлен груз 1015</p><p class="quiet">25 декабря, 23:35, Склад</p></li></ol>
+  </details>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

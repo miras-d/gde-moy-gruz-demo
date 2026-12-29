@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Проверить автоответ — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/" aria-current="page">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/chats/">← Чаты</a>
+      <h1>Проверить автоответ</h1>
+      <p>Пишите как клиент. Ответы настоящие, из базы грузов, но в WhatsApp ничего не уходит.</p>
+      <form method="post" action="/staff/chats/test/start" class="test-who"><input type="hidden" name="_csrf" value="">
+        <div class="field"><label for="f-phone">Кто пишет</label>
+          <select id="f-phone" name="phone" data-who>
+            <option value="77000001044" selected>Сауле Тлеуова, груз 1044</option><option value="77000001043">Нурлан Беков, груз 1043</option><option value="77000001042">Ольга Ветрова, груз 1042</option><option value="77000001041">Дамир Оспанов, груз 1041</option><option value="77000001040">Айгерим Сапарова, груз 1040</option><option value="77000001039">Канат Идрисов, груз 1039</option><option value="77000001038">Светлана Орлова, груз 1038</option><option value="77000001037">Руслан Токаев, груз 1037</option><option value="77000001036">Мадина Кенжебаева, груз 1036</option><option value="77000001035">Бауржан Алиев, груз 1035</option><option value="77000001034">Ирина Журавлёва, груз 1034</option><option value="77000001033">Арман Сеитов, груз 1033</option><option value="77000001031">Павел Соколов, грузы 1032, 1031</option><option value="77000001030">Динара Ержанова, груз 1030</option><option value="77000001029">Тимур Рахимов, груз 1029</option><option value="77000001028">Гульнара Абенова, груз 1028</option><option value="77000001026">Марина Лукина, груз 1026</option><option value="77000001024">Сауле Тлеуова, груз 1024</option><option value="77000001023">Нурлан Беков, груз 1023</option><option value="77000001022">Ольга Ветрова, груз 1022</option><option value="77000001021">Дамир Оспанов, груз 1021</option><option value="77000001020">Айгерим Сапарова, груз 1020</option><option value="77000001019">Канат Идрисов, груз 1019</option><option value="77000001018">Светлана Орлова, груз 1018</option><option value="77000001017">Руслан Токаев, груз 1017</option><option value="77000001016">Мадина Кенжебаева, груз 1016</option><option value="77000001015">Бауржан Алиев, груз 1015</option><option value="77000001014">Ирина Журавлёва, груз 1014</option><option value="77000001013">Арман Сеитов, груз 1013</option><option value="77000001012">Жанна Молдабекова, груз 1012</option><option value="77000001011">Павел Соколов, груз 1011</option><option value="77000001009">Тимур Рахимов, груз 1009</option><option value="77000001005">Ерлан Касенов, груз 1005</option><option value="77000001004">Сауле Тлеуова, груз 1004</option>
+            <option value="">Незнакомый номер</option>
+          </select></div>
+        <button class="button" type="submit">Начать заново</button>
+      </form>
+      
+      
+      <form method="post" action="/staff/chats/test" class="stack"><input type="hidden" name="_csrf" value="">
+        <div class="field"><label for="f-text">Сообщение клиента</label><input id="f-text" name="text" autocomplete="off" maxlength="2000"></div>
+        <button class="button primary big" type="submit">Отправить</button>
+        <div class="chips" role="group" aria-label="Готовые вопросы"><button class="chip" name="quick" value="Где мой груз?" type="submit">Где мой груз?</button><button class="chip" name="quick" value="Сколько платить?" type="submit">Сколько платить?</button><button class="chip" name="quick" value="Где забрать?" type="submit">Где забрать?</button><button class="chip" name="quick" value="Жүгім қайда?" type="submit">Жүгім қайда?</button><button class="chip" name="quick" value="Груз не нашли" type="submit">Груз не нашли</button><button class="chip" name="quick" value="Позовите менеджера" type="submit">Позовите менеджера</button></div>
+      </form>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

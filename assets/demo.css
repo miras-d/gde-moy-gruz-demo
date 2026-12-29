@@ -1,0 +1,6 @@
+/* Полоска вверху примера: переключает, чьими глазами смотреть. */
+.demo-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 4px; padding-block: 2px; }
+.demo-note a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 10px; color: #fff; font-weight: 600; }
+.demo-note a[aria-current] { text-decoration: none; background: rgb(255 255 255 / .18); border-radius: 8px; }
+.demo-found { margin-top: 12px; }
+@media print { .demo-note { display: none; } }

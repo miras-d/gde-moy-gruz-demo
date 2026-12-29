@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Хватит ли денег — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/" aria-current="page">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/money/">← Деньги</a>
+      <h1>Хватит ли денег</h1>
+      <div class="cash-verdict minus"><h2>Не хватит 40 500 ₸</h2><p>Деньги кончатся 31 декабря, а 1 января не будет хватать 40 500 ₸. Даже если грузы будут приходить как обычно.</p></div>
+      
+      <figure class="chart cash-chart" data-chart data-from-start>
+    <p class="chart-readout" data-readout aria-live="polite">Нажмите на столбик — покажем день</p>
+    <div class="chart-body">
+      <svg class="chart-axis" width="52" height="214" aria-hidden="true"><text x="46" y="11" text-anchor="end">тыс. ₸</text><text x="46" y="190" text-anchor="end">−200</text><text x="46" y="150.5" text-anchor="end">−100</text><text x="46" y="111" text-anchor="end">0</text><text x="46" y="71.5" text-anchor="end">100</text><text x="46" y="32" text-anchor="end">200</text></svg>
+      <svg class="chart-plot" width="100%" height="214" role="img" tabindex="0" aria-label="Сколько денег останется к вечеру каждого дня, 35 дней. Числа есть в таблице ниже">
+        <line class="chart-grid" x1="0" x2="100%" y1="186" y2="186"/><line class="chart-grid" x1="0" x2="100%" y1="146.5" y2="146.5"/><line class="chart-zero" x1="0" x2="100%" y1="107" y2="107"/><line class="chart-grid" x1="0" x2="100%" y1="67.5" y2="67.5"/><line class="chart-grid" x1="0" x2="100%" y1="28" y2="28"/>
+        <rect class="chart-bar after" data-bar="0" x="0.371%" width="2.114%" y="69.7" height="37.3" rx="2"/><rect class="chart-bar after" data-bar="1" x="3.229%" width="2.114%" y="69.7" height="37.3" rx="2"/><rect class="chart-bar minus" data-bar="2" x="6.086%" width="2.114%" y="107" height="8.1" rx="2"/><rect class="chart-bar minus" data-bar="3" x="8.943%" width="2.114%" y="107" height="16" rx="2"/><rect class="chart-bar minus" data-bar="4" x="11.8%" width="2.114%" y="107" height="1.2" rx="2"/><rect class="chart-bar after" data-bar="5" x="14.657%" width="2.114%" y="38.5" height="68.5" rx="2"/><rect class="chart-bar after" data-bar="6" x="17.514%" width="2.114%" y="36.5" height="70.5" rx="2"/><rect class="chart-bar after" data-bar="7" x="20.371%" width="2.114%" y="39.7" height="67.3" rx="2"/><rect class="chart-bar after" data-bar="8" x="23.229%" width="2.114%" y="39.7" height="67.3" rx="2"/><rect class="chart-bar after" data-bar="9" x="26.086%" width="2.114%" y="67.3" height="39.7" rx="2"/><rect class="chart-bar after" data-bar="10" x="28.943%" width="2.114%" y="75.2" height="31.8" rx="2"/><rect class="chart-bar after" data-bar="11" x="31.8%" width="2.114%" y="75.2" height="31.8" rx="2"/><rect class="chart-bar after" data-bar="12" x="34.657%" width="2.114%" y="75.2" height="31.8" rx="2"/><rect class="chart-bar after" data-bar="13" x="37.514%" width="2.114%" y="54.7" height="52.3" rx="2"/><rect class="chart-bar after" data-bar="14" x="40.371%" width="2.114%" y="57.8" height="49.2" rx="2"/><rect class="chart-bar after" data-bar="15" x="43.229%" width="2.114%" y="57.8" height="49.2" rx="2"/><rect class="chart-bar after" data-bar="16" x="46.086%" width="2.114%" y="57.8" height="49.2" rx="2"/><rect class="chart-bar after" data-bar="17" x="48.943%" width="2.114%" y="65.7" height="41.3" rx="2"/><rect class="chart-bar after" data-bar="18" x="51.8%" width="2.114%" y="65.7" height="41.3" rx="2"/><rect class="chart-bar after" data-bar="19" x="54.657%" width="2.114%" y="65.7" height="41.3" rx="2"/><rect class="chart-bar after" data-bar="20" x="57.514%" width="2.114%" y="57" height="50" rx="2"/><rect class="chart-bar after" data-bar="21" x="60.371%" width="2.114%" y="60.2" height="46.8" rx="2"/><rect class="chart-bar after" data-bar="22" x="63.229%" width="2.114%" y="60.2" height="46.8" rx="2"/><rect class="chart-bar after" data-bar="23" x="66.086%" width="2.114%" y="60.2" height="46.8" rx="2"/><rect class="chart-bar after" data-bar="24" x="68.943%" width="2.114%" y="68.1" height="38.9" rx="2"/><rect class="chart-bar after" data-bar="25" x="71.8%" width="2.114%" y="68.1" height="38.9" rx="2"/><rect class="chart-bar after" data-bar="26" x="74.657%" width="2.114%" y="68.1" height="38.9" rx="2"/><rect class="chart-bar after" data-bar="27" x="77.514%" width="2.114%" y="47.6" height="59.4" rx="2"/><rect class="chart-bar after" data-bar="28" x="80.371%" width="2.114%" y="50.7" height="56.3" rx="2"/><rect class="chart-bar after" data-bar="29" x="83.229%" width="2.114%" y="50.7" height="56.3" rx="2"/><rect class="chart-bar after" data-bar="30" x="86.086%" width="2.114%" y="50.7" height="56.3" rx="2"/><rect class="chart-bar after" data-bar="31" x="88.943%" width="2.114%" y="58.6" height="48.4" rx="2"/><rect class="chart-bar after" data-bar="32" x="91.8%" width="2.114%" y="58.6" height="48.4" rx="2"/><rect class="chart-bar after" data-bar="33" x="94.657%" width="2.114%" y="104" height="3" rx="2"/><rect class="chart-bar after" data-bar="34" x="97.514%" width="2.114%" y="95.3" height="11.7" rx="2"/>
+        <line class="chart-alone back" x1="0%" x2="2.857%" y1="69.7" y2="69.7"/><line class="chart-alone back" x1="2.857%" x2="5.714%" y1="69.7" y2="69.7"/><line class="chart-alone back" x1="5.714%" x2="8.571%" y1="115.1" y2="115.1"/><line class="chart-alone back" x1="8.571%" x2="11.429%" y1="123" y2="123"/><line class="chart-alone back" x1="11.429%" x2="14.286%" y1="108.2" y2="108.2"/><line class="chart-alone back" x1="14.286%" x2="17.143%" y1="38.5" y2="38.5"/><line class="chart-alone back" x1="17.143%" x2="20%" y1="36.5" y2="36.5"/><line class="chart-alone back" x1="20%" x2="22.857%" y1="39.7" y2="39.7"/><line class="chart-alone back" x1="22.857%" x2="25.714%" y1="39.7" y2="39.7"/><line class="chart-alone back" x1="25.714%" x2="28.571%" y1="67.3" y2="67.3"/><line class="chart-alone back" x1="28.571%" x2="31.429%" y1="75.2" y2="75.2"/><line class="chart-alone back" x1="31.429%" x2="34.286%" y1="75.2" y2="75.2"/><line class="chart-alone back" x1="34.286%" x2="37.143%" y1="75.2" y2="75.2"/><line class="chart-alone back" x1="37.143%" x2="40%" y1="75.2" y2="75.2"/><line class="chart-alone back" x1="40%" x2="42.857%" y1="78.4" y2="78.4"/><line class="chart-alone back" x1="42.857%" x2="45.714%" y1="78.4" y2="78.4"/><line class="chart-alone back" x1="45.714%" x2="48.571%" y1="78.4" y2="78.4"/><line class="chart-alone back" x1="48.571%" x2="51.429%" y1="86.3" y2="86.3"/><line class="chart-alone back" x1="51.429%" x2="54.286%" y1="86.3" y2="86.3"/><line class="chart-alone back" x1="54.286%" x2="57.143%" y1="86.3" y2="86.3"/><line class="chart-alone back" x1="57.143%" x2="60%" y1="98.1" y2="98.1"/><line class="chart-alone back" x1="60%" x2="62.857%" y1="101.3" y2="101.3"/><line class="chart-alone back" x1="62.857%" x2="65.714%" y1="101.3" y2="101.3"/><line class="chart-alone back" x1="65.714%" x2="68.571%" y1="101.3" y2="101.3"/><line class="chart-alone back" x1="68.571%" x2="71.429%" y1="109.2" y2="109.2"/><line class="chart-alone back" x1="71.429%" x2="74.286%" y1="109.2" y2="109.2"/><line class="chart-alone back" x1="74.286%" x2="77.143%" y1="109.2" y2="109.2"/><line class="chart-alone back" x1="77.143%" x2="80%" y1="109.2" y2="109.2"/><line class="chart-alone back" x1="80%" x2="82.857%" y1="112.3" y2="112.3"/><line class="chart-alone back" x1="82.857%" x2="85.714%" y1="112.3" y2="112.3"/><line class="chart-alone back" x1="85.714%" x2="88.571%" y1="112.3" y2="112.3"/><line class="chart-alone back" x1="88.571%" x2="91.429%" y1="120.2" y2="120.2"/><line class="chart-alone back" x1="91.429%" x2="94.286%" y1="120.2" y2="120.2"/><line class="chart-alone back" x1="94.286%" x2="97.143%" y1="165.7" y2="165.7"/><line class="chart-alone back" x1="97.143%" x2="100%" y1="177.5" y2="177.5"/><line class="chart-alone" x1="0%" x2="2.857%" y1="69.7" y2="69.7"/><line class="chart-alone" x1="2.857%" x2="5.714%" y1="69.7" y2="69.7"/><line class="chart-alone" x1="5.714%" x2="8.571%" y1="115.1" y2="115.1"/><line class="chart-alone" x1="8.571%" x2="11.429%" y1="123" y2="123"/><line class="chart-alone" x1="11.429%" x2="14.286%" y1="108.2" y2="108.2"/><line class="chart-alone" x1="14.286%" x2="17.143%" y1="38.5" y2="38.5"/><line class="chart-alone" x1="17.143%" x2="20%" y1="36.5" y2="36.5"/><line class="chart-alone" x1="20%" x2="22.857%" y1="39.7" y2="39.7"/><line class="chart-alone" x1="22.857%" x2="25.714%" y1="39.7" y2="39.7"/><line class="chart-alone" x1="25.714%" x2="28.571%" y1="67.3" y2="67.3"/><line class="chart-alone" x1="28.571%" x2="31.429%" y1="75.2" y2="75.2"/><line class="chart-alone" x1="31.429%" x2="34.286%" y1="75.2" y2="75.2"/><line class="chart-alone" x1="34.286%" x2="37.143%" y1="75.2" y2="75.2"/><line class="chart-alone" x1="37.143%" x2="40%" y1="75.2" y2="75.2"/><line class="chart-alone" x1="40%" x2="42.857%" y1="78.4" y2="78.4"/><line class="chart-alone" x1="42.857%" x2="45.714%" y1="78.4" y2="78.4"/><line class="chart-alone" x1="45.714%" x2="48.571%" y1="78.4" y2="78.4"/><line class="chart-alone" x1="48.571%" x2="51.429%" y1="86.3" y2="86.3"/><line class="chart-alone" x1="51.429%" x2="54.286%" y1="86.3" y2="86.3"/><line class="chart-alone" x1="54.286%" x2="57.143%" y1="86.3" y2="86.3"/><line class="chart-alone" x1="57.143%" x2="60%" y1="98.1" y2="98.1"/><line class="chart-alone" x1="60%" x2="62.857%" y1="101.3" y2="101.3"/><line class="chart-alone" x1="62.857%" x2="65.714%" y1="101.3" y2="101.3"/><line class="chart-alone" x1="65.714%" x2="68.571%" y1="101.3" y2="101.3"/><line class="chart-alone" x1="68.571%" x2="71.429%" y1="109.2" y2="109.2"/><line class="chart-alone" x1="71.429%" x2="74.286%" y1="109.2" y2="109.2"/><line class="chart-alone" x1="74.286%" x2="77.143%" y1="109.2" y2="109.2"/><line class="chart-alone" x1="77.143%" x2="80%" y1="109.2" y2="109.2"/><line class="chart-alone" x1="80%" x2="82.857%" y1="112.3" y2="112.3"/><line class="chart-alone" x1="82.857%" x2="85.714%" y1="112.3" y2="112.3"/><line class="chart-alone" x1="85.714%" x2="88.571%" y1="112.3" y2="112.3"/><line class="chart-alone" x1="88.571%" x2="91.429%" y1="120.2" y2="120.2"/><line class="chart-alone" x1="91.429%" x2="94.286%" y1="120.2" y2="120.2"/><line class="chart-alone" x1="94.286%" x2="97.143%" y1="165.7" y2="165.7"/><line class="chart-alone" x1="97.143%" x2="100%" y1="177.5" y2="177.5"/>
+        <text x="0" y="208">сегодня</text>
+        <text x="100%" y="208" text-anchor="end">1 февраля</text>
+        <rect class="chart-hit" data-hit="0" data-text="29 декабря, вторник: останется 94 500 ₸. Грузчикам −8 000" x="0%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="1" data-text="30 декабря, среда: останется 94 500 ₸" x="2.857%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="2" data-text="31 декабря, четверг: не хватает 20 500 ₸. Аренда склада −115 000" x="5.714%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="3" data-text="1 января, пятница: не хватает 40 500 ₸. Солярка −20 000" x="8.571%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="4" data-text="2 января, суббота: не хватает 3 000 ₸. 5 грузов +37 500" x="11.429%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="5" data-text="3 января, воскресенье: останется 173 500 ₸. 20 грузов +176 500" x="14.286%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="6" data-text="4 января, понедельник: останется 178 500 ₸. 4 груза +35 000, Водителям −30 000" x="17.143%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="7" data-text="5 января, вторник: останется 170 500 ₸. Грузчикам −8 000" x="20%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="8" data-text="6 января, среда: останется 170 500 ₸" x="22.857%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="9" data-text="7 января, четверг: останется 100 500 ₸. Лизинг Volvo FH −70 000" x="25.714%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="10" data-text="8 января, пятница: останется 80 500 ₸. Солярка −20 000" x="28.571%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="11" data-text="9 января, суббота: останется 80 500 ₸" x="31.429%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="12" data-text="10 января, воскресенье: останется 80 500 ₸" x="34.286%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="13" data-text="11 января, понедельник: останется 132 500 ₸. новые грузы +52 000" x="37.143%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="14" data-text="12 января, вторник: останется 124 500 ₸. Грузчикам −8 000" x="40%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="15" data-text="13 января, среда: останется 124 500 ₸" x="42.857%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="16" data-text="14 января, четверг: останется 124 500 ₸" x="45.714%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="17" data-text="15 января, пятница: останется 104 500 ₸. Солярка −20 000" x="48.571%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="18" data-text="16 января, суббота: останется 104 500 ₸" x="51.429%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="19" data-text="17 января, воскресенье: останется 104 500 ₸" x="54.286%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="20" data-text="18 января, понедельник: останется 126 500 ₸. новые грузы +52 000, Водителям −30 000" x="57.143%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="21" data-text="19 января, вторник: останется 118 500 ₸. Грузчикам −8 000" x="60%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="22" data-text="20 января, среда: останется 118 500 ₸" x="62.857%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="23" data-text="21 января, четверг: останется 118 500 ₸" x="65.714%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="24" data-text="22 января, пятница: останется 98 500 ₸. Солярка −20 000" x="68.571%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="25" data-text="23 января, суббота: останется 98 500 ₸" x="71.429%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="26" data-text="24 января, воскресенье: останется 98 500 ₸" x="74.286%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="27" data-text="25 января, понедельник: останется 150 500 ₸. новые грузы +52 000" x="77.143%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="28" data-text="26 января, вторник: останется 142 500 ₸. Грузчикам −8 000" x="80%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="29" data-text="27 января, среда: останется 142 500 ₸" x="82.857%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="30" data-text="28 января, четверг: останется 142 500 ₸" x="85.714%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="31" data-text="29 января, пятница: останется 122 500 ₸. Солярка −20 000" x="88.571%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="32" data-text="30 января, суббота: останется 122 500 ₸" x="91.429%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="33" data-text="31 января, воскресенье: останется 7 500 ₸. Аренда склада −115 000" x="94.286%" width="2.857%" y="0" height="186"/><rect class="chart-hit" data-hit="34" data-text="1 февраля, понедельник: останется 29 500 ₸. новые грузы +52 000, Водителям −30 000" x="97.143%" width="2.857%" y="0" height="186"/>
+      </svg>
+    </div>
+    <ul class="chart-legend quiet small">
+      <li><i class="key-bar"></i>если грузы будут приходить как обычно</li>
+      <li><i class="key-bar minus"></i>не хватает</li>
+      <li><i class="key-line"></i>если новых грузов не будет</li>
+    </ul>
+    <details><summary>Показать числами</summary>
+      <div class="table-wrap"><table><thead><tr><th>День</th><th>Что будет</th><th class="num">Останется</th></tr></thead>
+      <tbody><tr><td class="nowrap">29 декабря</td><td><div>Грузчикам −8 000</div></td><td class="num nowrap">94 500</td></tr><tr><td class="nowrap">31 декабря</td><td><div>Аренда склада −115 000</div></td><td class="num nowrap minus">−20 500</td></tr><tr><td class="nowrap">1 января</td><td><div>Солярка −20 000</div></td><td class="num nowrap minus">−40 500</td></tr><tr><td class="nowrap">2 января</td><td><div>5 грузов +37 500</div></td><td class="num nowrap minus">−3 000</td></tr><tr><td class="nowrap">3 января</td><td><div>20 грузов +176 500</div></td><td class="num nowrap">173 500</td></tr><tr><td class="nowrap">4 января</td><td><div>4 груза +35 000</div><div>Водителям −30 000</div></td><td class="num nowrap">178 500</td></tr><tr><td class="nowrap">5 января</td><td><div>Грузчикам −8 000</div></td><td class="num nowrap">170 500</td></tr><tr><td class="nowrap">7 января</td><td><div>Лизинг Volvo FH −70 000</div></td><td class="num nowrap">100 500</td></tr><tr><td class="nowrap">8 января</td><td><div>Солярка −20 000</div></td><td class="num nowrap">80 500</td></tr><tr><td class="nowrap">11 января</td><td><div>новые грузы +52 000</div></td><td class="num nowrap">132 500</td></tr><tr><td class="nowrap">12 января</td><td><div>Грузчикам −8 000</div></td><td class="num nowrap">124 500</td></tr><tr><td class="nowrap">15 января</td><td><div>Солярка −20 000</div></td><td class="num nowrap">104 500</td></tr><tr><td class="nowrap">18 января</td><td><div>новые грузы +52 000</div><div>Водителям −30 000</div></td><td class="num nowrap">126 500</td></tr><tr><td class="nowrap">19 января</td><td><div>Грузчикам −8 000</div></td><td class="num nowrap">118 500</td></tr><tr><td class="nowrap">22 января</td><td><div>Солярка −20 000</div></td><td class="num nowrap">98 500</td></tr><tr><td class="nowrap">25 января</td><td><div>новые грузы +52 000</div></td><td class="num nowrap">150 500</td></tr><tr><td class="nowrap">26 января</td><td><div>Грузчикам −8 000</div></td><td class="num nowrap">142 500</td></tr><tr><td class="nowrap">29 января</td><td><div>Солярка −20 000</div></td><td class="num nowrap">122 500</td></tr><tr><td class="nowrap">31 января</td><td><div>Аренда склада −115 000</div></td><td class="num nowrap">7 500</td></tr><tr><td class="nowrap">1 февраля</td><td><div>новые грузы +52 000</div><div>Водителям −30 000</div></td><td class="num nowrap">29 500</td></tr></tbody></table></div>
+    </details>
+  </figure>
+      <div class="today-grid">
+        <div><section class="block" id="todo">
+    <h2>Что сделать</h2>
+    <p>Перенесёте платежи — денег хватит.</p>
+    <ul class="cargo-list">
+      <li class="cargo-row">
+        <p class="cargo-link"><b>Отложить: Аренда склада, 115 000 ₸</b><span class="quiet">Заплатить 3 января, а не 31 декабря</span></p>
+        <div class="row-actions"><form method="post" action="/staff/money/plan/expenses/3/move"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2026-12-31"><input type="hidden" name="to" value="2027-01-03"><button class="button" type="submit" aria-label="Перенести: Аренда склада">Перенести</button></form></div>
+      </li>
+      <li class="cargo-row"><a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/money/#debts"><b>Собрать долги: 7 500 ₸</b><span class="quiet">Забрали груз, но не заплатили: 2 груза</span></a></li>
+      <li class="cargo-row"><a class="cargo-link" href="#late"><b>Напомнить забрать груз: 32 500 ₸</b><span class="quiet">Лежат дольше обычного: 4 груза</span></a></li>
+    </ul>
+  </section><section class="block" id="expenses">
+    <h2>Расходы</h2>
+    <ul class="cargo-list"><li class="cargo-row" id="expense-2">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/money/plan/expenses/2/">
+      <b>Грузчикам: 8 000 ₸</b>
+      <span>Сегодня</span>
+      <span class="quiet">Каждую неделю</span>
+      
+    </a>
+    <form method="post" action="/staff/money/plan/expenses/2/paid"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2026-12-29">
+    
+    <div class="row-actions">
+      <button class="button" type="submit" aria-label="Оплатил сейчас: Грузчикам">Оплатил</button>
+      
+    </div>
+  </form>
+  </li><li class="cargo-row" id="expense-3">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/money/plan/expenses/3/">
+      <b>Аренда склада: 115 000 ₸</b>
+      <span>31 декабря</span>
+      <span class="quiet">Каждый месяц, может подождать 7 дней</span>
+      
+    </a>
+    <form method="post" action="/staff/money/plan/expenses/3/paid"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2026-12-31">
+    
+    <div class="row-actions">
+      <button class="button" type="submit" aria-label="Оплатил сейчас: Аренда склада">Оплатил</button>
+      
+    </div>
+  </form>
+  </li><li class="cargo-row" id="expense-1">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/money/plan/expenses/1/">
+      <b>Солярка: 20 000 ₸</b>
+      <span>1 января</span>
+      <span class="quiet">Каждую неделю</span>
+      
+    </a>
+    <form method="post" action="/staff/money/plan/expenses/1/paid"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2027-01-01">
+    
+    <div class="row-actions">
+      <button class="button" type="submit" aria-label="Оплатил сейчас: Солярка">Оплатил</button>
+      
+    </div>
+  </form>
+  </li><li class="cargo-row" id="expense-4">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/money/plan/expenses/4/">
+      <b>Водителям: 30 000 ₸</b>
+      <span>4 января</span>
+      <span class="quiet">Раз в две недели, может подождать 3 дня</span>
+      
+    </a>
+    <form method="post" action="/staff/money/plan/expenses/4/paid"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2027-01-04">
+    
+    <div class="row-actions">
+      <button class="button" type="submit" aria-label="Оплатил сейчас: Водителям">Оплатил</button>
+      
+    </div>
+  </form>
+  </li><li class="cargo-row" id="expense-5">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/money/plan/expenses/5/">
+      <b>Лизинг Volvo FH: 70 000 ₸</b>
+      <span>7 января</span>
+      <span class="quiet">Каждый месяц</span>
+      
+    </a>
+    <form method="post" action="/staff/money/plan/expenses/5/paid"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2027-01-07">
+    
+    <div class="row-actions">
+      <button class="button" type="submit" aria-label="Оплатил сейчас: Лизинг Volvo FH">Оплатил</button>
+      
+    </div>
+  </form>
+  </li></ul>
+    
+    <details>
+      <summary>Добавить расход</summary>
+      
+      <form method="post" action="/staff/money/plan/expenses#expenses" class="stack" novalidate>
+        <input type="hidden" name="_csrf" value="">
+        
+    
+  <div class="field">
+    <label for="f-name">За что</label>
+    <input id="f-name" name="name" value="" list="expense-names" maxlength="60" autocomplete="off" required>
+    
+  </div>
+    <datalist id="expense-names"><option value="Солярка"><option value="Водителям"><option value="Грузчикам"><option value="Аренда склада"><option value="Лизинг"><option value="Ремонт машины"><option value="Кредит"><option value="Налоги"><option value="Страховка"></datalist>
+    
+  <div class="field">
+    <label for="f-amount">Сколько, ₸</label>
+    <input id="f-amount" name="amount" value="" inputmode="numeric" maxlength="20" autocomplete="off" required>
+    
+  </div>
+    
+  <div class="field">
+    <label for="f-date">Когда платить в ближайший раз</label>
+    <input id="f-date" name="date" value="" type="date" required>
+    
+  </div>
+    
+  <div class="field">
+    <label for="f-every">Как часто</label>
+    <select id="f-every" name="every"><option value="once">Один раз</option><option value="week">Каждую неделю</option><option value="twoweeks">Раз в две недели</option><option value="month" selected>Каждый месяц</option><option value="year">Раз в год</option></select>
+    
+  </div>
+    
+  <div class="field">
+    <label for="f-wait">Можно отложить, если денег не хватит?</label>
+    <select id="f-wait" name="wait"><option value="0" selected>Нет, платить в срок</option><option value="3">Да, на 3 дня</option><option value="7">Да, на неделю</option><option value="14">Да, на 2 недели</option><option value="30">Да, на месяц</option></select>
+    
+  </div>
+        <button class="button primary big" type="submit">Добавить расход</button>
+      </form>
+    </details>
+    <details>
+      <summary>Оплатили за неделю</summary>
+      <ul class="cargo-list"><li class="cargo-row">
+        <p class="cargo-link"><b>Солярка: 20 000 ₸</b><span class="quiet">Отметили 25 декабря</span></p>
+        <div class="row-actions"><form method="post" action="/staff/money/plan/spendings/1/back"><input type="hidden" name="_csrf" value=""><button class="button" type="submit" aria-label="Вернуть в расходы: Солярка">Вернуть</button></form></div>
+      </li></ul>
+    </details>
+  </section></div>
+        <div><section class="block" id="balance">
+    <h2>Деньги сейчас</h2>
+    <p class="cash-sum">102 500 ₸</p>
+    <p class="quiet">24 декабря было 95 000 ₸, клиенты заплатили 27 500 ₸, расходы 20 000 ₸.</p>
+    
+    <details><summary>Вписать остаток заново</summary>
+  <form method="post" action="/staff/money/plan/balance" class="stack" novalidate>
+    <input type="hidden" name="_csrf" value="">
+    
+  <div class="field">
+    <label for="f-balance">Сколько денег сейчас, ₸</label>
+    <input id="f-balance" name="balance" value="" inputmode="numeric" maxlength="20" autocomplete="off" required aria-describedby="n-balance">
+    <p id="n-balance" class="field-hint">Наличные, Kaspi и счёт вместе</p>
+  </div>
+    <button class="button primary big" type="submit">Сохранить остаток</button>
+  </form></details>
+  </section><section class="block" id="income">
+    <h2>Что придёт от клиентов</h2>
+    <dl class="facts">
+      <div><dt>За грузы, которые уже приняли</dt><dd class="nowrap">249 000 ₸</dd></div>
+      <div><dt>Обычно в неделю, с новыми грузами</dt><dd class="nowrap">52 000 ₸</dd></div>
+    </dl>
+    <p class="quiet small">Деньги за груз ждём через 4 дня после прибытия: к этому дню забирают 8 грузов из 10.</p>
+    
+      <h3>В прогноз не взяли</h3>
+      <dl class="facts">
+        <div><dt><a href="/gde-moy-gruz-demo/owner/staff/money/#debts">Долги</a></dt><dd class="nowrap">7 500 ₸</dd></div>
+        <div><dt>Давно не забирают</dt><dd class="nowrap">32 500 ₸</dd></div>
+        <div><dt>Груз ищут</dt><dd class="nowrap">25 000 ₸</dd></div>
+        
+      </dl>
+    <details id="late"><summary>Кто давно не забирает</summary>
+      <ul class="cargo-list"><li class="cargo-row">
+        <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/54/"><b>7 500 ₸</b><span>Сауле Тлеуова, груз 1004</span><span class="quiet">Семей, прибыл 21 декабря</span></a>
+        <div class="row-actions"><a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201004%20%D0%BF%D1%80%D0%B8%D0%B1%D1%8B%D0%BB%20%D0%B2%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9.%20%D0%9C%D0%B5%D1%81%D1%82%3A%203.%20%D0%9C%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D1%8C%3A%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%2C%2012%2C%209%3A00%E2%80%9319%3A00.%20%D0%9A%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%3A%207%C2%A0500%C2%A0%E2%82%B8.%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FepQV4ScKyfUgvVg3iYkGAlTp" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/54/notify" data-with="" data-number="1004" aria-label="Написать в WhatsApp. Груз 1004">WhatsApp</a></div>
+      </li><li class="cargo-row">
+        <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/55/"><b>10 000 ₸</b><span>Ерлан Касенов, груз 1005</span><span class="quiet">Семей, прибыл 21 декабря</span></a>
+        <div class="row-actions"><a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201005%20%D0%BF%D1%80%D0%B8%D0%B1%D1%8B%D0%BB%20%D0%B2%20%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9.%20%D0%9C%D0%B5%D1%81%D1%82%3A%204.%20%D0%9C%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D1%8C%3A%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%2C%2012%2C%209%3A00%E2%80%9319%3A00.%20%D0%9A%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%3A%2010%C2%A0000%C2%A0%E2%82%B8.%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2Fib5Lo1VtarIflb7hrckOhCv7" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/55/notify" data-with="" data-number="1005" aria-label="Написать в WhatsApp. Груз 1005">WhatsApp</a></div>
+      </li><li class="cargo-row">
+        <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/59/"><b>5 000 ₸</b><span>Тимур Рахимов, груз 1009</span><span class="quiet">Усть-Каменогорск, прибыл 22 декабря</span></a>
+        <div class="row-actions"><a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201009%20%D0%BF%D1%80%D0%B8%D0%B1%D1%8B%D0%BB%20%D0%B2%20%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA.%20%D0%9C%D0%B5%D1%81%D1%82%3A%202.%20%D0%9C%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B1%D0%B8%D1%80%D0%B0%D1%82%D1%8C%3A%20%D1%83%D0%BB.%20%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%2C%2012%2C%209%3A00%E2%80%9319%3A00.%20%D0%9A%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%3A%205%C2%A0000%C2%A0%E2%82%B8.%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FOJ-aEc4S2mx_ujQ2BJC3CIB6" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/59/notify" data-with="" data-number="1009" aria-label="Написать в WhatsApp. Груз 1009">WhatsApp</a></div>
+      </li><li class="cargo-row">
+        <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/61/"><b>10 000 ₸</b><span>Павел Соколов, груз 1011</span><span class="quiet">Усть-Каменогорск, прибыл 22 декабря</span></a>
+        <div class="row-actions"><a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201011%20%D0%BF%D1%80%D0%B8%D1%88%D1%91%D0%BB%20%D1%81%20%D0%BF%D0%BE%D0%B2%D1%80%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC.%20%D0%9E%D1%82%D0%B2%D0%B5%D1%82%D1%8C%D1%82%D0%B5%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%BE%20%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%2C%20%D1%80%D0%B5%D1%88%D0%B8%D0%BC%2C%20%D1%87%D1%82%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B4%D0%B0%D0%BB%D1%8C%D1%88%D0%B5.%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FY09CPPX26megGZ2WP7KtPTCz" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/61/notify" data-with="" data-number="1011" aria-label="Написать в WhatsApp. Груз 1011">WhatsApp</a></div>
+      </li></ul></details>
+  </section></div>
+      </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

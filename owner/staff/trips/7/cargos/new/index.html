@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Добавить груз — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/trips/7/">← Рейс 202</a>
+      <h1>Добавить груз</h1>
+      
+      <form method="post" action="/staff/trips/7/cargos" class="stack" novalidate>
+        <input type="hidden" name="_csrf" value="">
+        
+  <div class="field">
+    <label for="f-number">Номер груза</label>
+    <input id="f-number" name="number" value="" inputmode="numeric" autocomplete="off" maxlength="30" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-client_name">Имя</label>
+    <input id="f-client_name" name="client_name" value="" autocomplete="off" maxlength="100" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-phone">Телефон</label>
+    <input id="f-phone" name="phone" value="" type="tel" autocomplete="off" maxlength="30" required aria-describedby="n-phone">
+    <p id="n-phone" class="field-hint">Можно с 8 или с +7</p>
+  </div>
+        
+  <div class="field">
+    <label for="f-city">Город</label>
+    <select id="f-city" name="city">
+      <option value="">Выберите город</option>
+      <option value="karaganda">Караганда</option><option value="astana">Астана</option>
+    </select>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-places">Число мест</label>
+    <input id="f-places" name="places" value="" inputmode="numeric" autocomplete="off" maxlength="4" required>
+    
+  </div>
+        
+    
+  <div class="field">
+    <label for="f-price">К оплате за доставку, ₸</label>
+    <input id="f-price" name="price" value="" inputmode="numeric" autocomplete="off" maxlength="20" data-hint="Клиент увидит эту сумму. Можно не заполнять" aria-describedby="n-price">
+    <p id="n-price" class="field-hint">Клиент увидит эту сумму. Можно не заполнять</p>
+  </div>
+    <details class="lines-edit" data-lines>
+      <summary>Из чего сложилась цена</summary>
+      <div class="lines-form">
+        <p class="field-hint">Можно не заполнять. Итог посчитает сайт, а клиент увидит эти строки у себя</p>
+        <ol class="line-list" data-line-list></ol>
+        <p class="line-total" data-line-total hidden><span>Итого<span class="quiet" data-line-rounding></span></span><b></b></p>
+        <p id="lines-add"><b>Добавить строку</b></p>
+        <div class="chips" data-line-chips role="group" aria-labelledby="lines-add"><button type="button" class="chip" data-line-add="weight">Перевозка по весу</button><button type="button" class="chip" data-line-add="volume">Перевозка по объёму</button><button type="button" class="chip" data-line-add="place">Перевозка за место</button><button type="button" class="chip" data-line-add="loading">Погрузка</button><button type="button" class="chip" data-line-add="packing">Упаковка</button><button type="button" class="chip" data-line-add="storage">Хранение</button><button type="button" class="chip" data-line-add="address">Адресная доставка</button><button type="button" class="chip" data-line-add="other">Другое</button><button type="button" class="chip" data-line-add="discount">Скидка</button></div>
+      </div>
+      <template data-line-new="weight"><li data-line="weight">
+    <input type="hidden" name="line_kind" value="weight">
+    <div class="line-head"><b>Перевозка по весу</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Перевозка по весу»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Вес, кг</span><input name="line_qty" value="" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка за кг, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="volume"><li data-line="volume">
+    <input type="hidden" name="line_kind" value="volume">
+    <div class="line-head"><b>Перевозка по объёму</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Перевозка по объёму»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Объём, м³</span><input name="line_qty" value="" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка за м³, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="place"><li data-line="place">
+    <input type="hidden" name="line_kind" value="place">
+    <div class="line-head"><b>Перевозка за место</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Перевозка за место»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Сколько мест</span><input name="line_qty" value="" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка за место, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="loading"><li data-line="loading">
+    <input type="hidden" name="line_kind" value="loading">
+    <div class="line-head"><b>Погрузка</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Погрузка»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Количество</span><input name="line_qty" value="1" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="packing"><li data-line="packing">
+    <input type="hidden" name="line_kind" value="packing">
+    <div class="line-head"><b>Упаковка</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Упаковка»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Количество</span><input name="line_qty" value="1" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="storage"><li data-line="storage">
+    <input type="hidden" name="line_kind" value="storage">
+    <div class="line-head"><b>Хранение</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Хранение»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Сколько дней</span><input name="line_qty" value="" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка за день, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="address"><li data-line="address">
+    <input type="hidden" name="line_kind" value="address">
+    <div class="line-head"><b>Адресная доставка</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Адресная доставка»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Количество</span><input name="line_qty" value="1" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="other"><li data-line="other">
+    <input type="hidden" name="line_kind" value="other">
+    <div class="line-head"><b>Другое</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Другое»">Убрать</button></div>
+    <div class="field name"><label><span>Название, его увидит клиент</span><input name="line_name" value="" autocomplete="off" maxlength="60"></label>
+      </div>
+    <div class="field qty"><label><span>Количество</span><input name="line_qty" value="1" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Ставка, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template><template data-line-new="discount"><li data-line="discount">
+    <input type="hidden" name="line_kind" value="discount">
+    <div class="line-head"><b>Скидка</b><button type="button" class="text-button" data-line-remove aria-label="Убрать строку «Скидка»">Убрать</button></div>
+    <input type="hidden" name="line_name" value="">
+    <div class="field qty"><label><span>Количество</span><input name="line_qty" value="1" autocomplete="off" inputmode="decimal" maxlength="12"></label>
+      </div>
+    <div class="field rate"><label><span>Размер скидки, ₸</span><input name="line_rate" value="" autocomplete="off" inputmode="numeric" maxlength="20"></label>
+      </div>
+    <p class="line-sum" data-line-sum></p>
+  </li></template>
+    </details>
+        <button class="button primary big" type="submit">Добавить груз</button>
+        <button class="button big" name="do" value="more" type="submit">Добавить и внести следующий</button>
+      </form>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

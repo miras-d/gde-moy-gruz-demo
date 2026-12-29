@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Настройки — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/" aria-current="page">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <h1>Настройки</h1>
+      
+      <form method="post" action="/staff/settings" class="stack" novalidate>
+        <input type="hidden" name="_csrf" value="">
+        
+  <div class="field">
+    <label for="f-stuck_days">Рейс застрял: сколько дней нет нового статуса</label>
+    <input id="f-stuck_days" name="stuck_days" value="2" inputmode="numeric" autocomplete="off" maxlength="2" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-unclaimed_days">Груз не забрали: сколько дней он лежит</label>
+    <input id="f-unclaimed_days" name="unclaimed_days" value="5" inputmode="numeric" autocomplete="off" maxlength="2" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-launch_date">Дата запуска сайта</label>
+    <input id="f-launch_date" name="launch_date" value="2026-12-17" type="date" aria-describedby="n-launch_date">
+    <p id="n-launch_date" class="field-hint">График сравнит, сколько вопросов было до этого дня и после</p>
+  </div>
+        <button class="button primary big" type="submit">Сохранить настройки</button>
+      </form>
+      <p class="links"><a class="link" href="/gde-moy-gruz-demo/owner/staff/settings/times/">Сроки в пути по городам</a><a class="link" href="/gde-moy-gruz-demo/owner/staff/telegram/">Напоминания в Telegram</a></p>
+      <details class="block history"><summary>История</summary>
+    <ol><li><p>Дата запуска: было не указано, стало 17 декабря</p><p class="quiet">29 декабря, 22:35, Владелец</p></li></ol>
+  </details>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

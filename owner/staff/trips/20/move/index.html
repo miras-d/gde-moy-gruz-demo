@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Перенести в другой рейс, рейс 215 — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/trips/20/">← Рейс 215</a>
+      <h1>Не влезло: перенести в другой рейс</h1>
+      <p>Отметьте груз, который не поместился. Если остались не все места, впишите, сколько: на них появится отдельный груз с номером вроде 1041-2. Наклейки на коробках менять не нужно.</p>
+      
+      
+      <form method="post" action="/staff/trips/20/move" class="stack" data-move novalidate>
+        <input type="hidden" name="_csrf" value="">
+        <section class="city-group">
+      <h2>Шымкент <span class="quiet">ждём 30 декабря</span></h2>
+      <ul class="move-list"><li class="move-row">
+    <label class="option"><input type="checkbox" name="cargo" value="92">
+      <span><b>1042</b> Ольга Ветрова<span class="quiet">, 5 мест, в машине 4</span></span></label>
+    <input type="hidden" name="seen_92" value="4">
+    <label class="move-places"><span>Не влезло мест</span><input name="places_92" value="1" inputmode="numeric" autocomplete="off" maxlength="4"><span class="quiet">из 5</span></label>
+    
+  </li><li class="move-row">
+    <label class="option"><input type="checkbox" name="cargo" value="93" checked>
+      <span><b>1043</b> Нурлан Беков<span class="quiet">, 6 мест</span></span></label>
+    <input type="hidden" name="seen_93" value="0">
+    <label class="move-places"><span>Не влезло мест</span><input name="places_93" value="6" inputmode="numeric" autocomplete="off" maxlength="4"><span class="quiet">из 6</span></label>
+    
+  </li><li class="move-row">
+    <label class="option"><input type="checkbox" name="cargo" value="94">
+      <span><b>1044</b> Сауле Тлеуова<span class="quiet">, 1 место</span></span></label>
+    <input type="hidden" name="seen_94" value="0">
+    
+    
+  </li></ul>
+      <details><summary>Уже в машине: 1 груз</summary><ul class="move-list"><li class="move-row">
+    <label class="option"><input type="checkbox" name="cargo" value="91">
+      <span><b>1041</b> Дамир Оспанов<span class="quiet">, 4 места, в машине 4</span></span></label>
+    <input type="hidden" name="seen_91" value="4">
+    <label class="move-places"><span>Не влезло мест</span><input name="places_91" value="4" inputmode="numeric" autocomplete="off" maxlength="4"><span class="quiet">из 4</span></label>
+    
+  </li></ul></details>
+      <div class="field">
+        <label for="f-trip_shymkent">В какой рейс</label>
+        <select id="f-trip_shymkent" name="trip_shymkent"><option value="21">Рейс 216, приедет 31 декабря</option></select>
+        
+      </div>
+    </section>
+        <p class="quiet">Клиент сразу увидит новую дату по своей ссылке. Написать ему можно на следующей странице.</p>
+        <button class="button primary big" type="submit">Перенести</button>
+      </form>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

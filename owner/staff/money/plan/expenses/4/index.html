@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Водителям — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/" aria-current="page">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/money/plan/#expense-4">← Хватит ли денег</a>
+      <h1>Водителям</h1>
+      <p>Платить 4 января.</p>
+      
+      <section class="block"><h2>Оплатили</h2>
+        <form method="post" action="/staff/money/plan/expenses/4/paid" class="stack"><input type="hidden" name="_csrf" value=""><input type="hidden" name="due" value="2027-01-04">
+    
+  <div class="field">
+    <label for="f-paid">Сколько заплатили, ₸</label>
+    <input id="f-paid" name="paid" value="30 000" inputmode="numeric" maxlength="20" autocomplete="off">
+    
+  </div>
+    <div class="row-actions">
+      <button class="button" type="submit" aria-label="Оплатил сейчас: Водителям">Оплатил</button>
+      
+    </div>
+  </form>
+        
+      </section>
+      <section class="block"><h2>Исправить</h2>
+        <form method="post" action="/staff/money/plan/expenses/4" class="stack" novalidate>
+          <input type="hidden" name="_csrf" value="">
+          
+    
+  <div class="field">
+    <label for="f-name">За что</label>
+    <input id="f-name" name="name" value="Водителям" list="expense-names" maxlength="60" autocomplete="off" required>
+    
+  </div>
+    <datalist id="expense-names"><option value="Солярка"><option value="Водителям"><option value="Грузчикам"><option value="Аренда склада"><option value="Лизинг"><option value="Ремонт машины"><option value="Кредит"><option value="Налоги"><option value="Страховка"></datalist>
+    
+  <div class="field">
+    <label for="f-amount">Сколько, ₸</label>
+    <input id="f-amount" name="amount" value="30 000" inputmode="numeric" maxlength="20" autocomplete="off" required>
+    
+  </div>
+    
+  <div class="field">
+    <label for="f-date">Когда платить в ближайший раз</label>
+    <input id="f-date" name="date" value="2027-01-04" type="date" required>
+    
+  </div>
+    
+  <div class="field">
+    <label for="f-every">Как часто</label>
+    <select id="f-every" name="every"><option value="once">Один раз</option><option value="week">Каждую неделю</option><option value="twoweeks" selected>Раз в две недели</option><option value="month">Каждый месяц</option><option value="year">Раз в год</option></select>
+    
+  </div>
+    
+  <div class="field">
+    <label for="f-wait">Можно отложить, если денег не хватит?</label>
+    <select id="f-wait" name="wait"><option value="0">Нет, платить в срок</option><option value="3" selected>Да, на 3 дня</option><option value="7">Да, на неделю</option><option value="14">Да, на 2 недели</option><option value="30">Да, на месяц</option></select>
+    
+  </div>
+          <button class="button primary big" type="submit">Сохранить расход</button>
+        </form>
+        <form method="post" action="/staff/money/plan/expenses/4/close"><input type="hidden" name="_csrf" value=""><button class="text-button" type="submit">Больше не платим, убрать</button></form>
+      </section>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

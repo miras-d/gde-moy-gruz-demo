@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Вход — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="client"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/" aria-current="true">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/">владелец</a></nav>
+  
+  <main class="staff-main narrow login">
+    <p class="brand"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="36" height="36"><span>Көш Карго</span></p>
+    <h1>Вход для сотрудников</h1>
+    
+    <form method="post" action="/staff/login" class="stack">
+      <div class="field"><label for="login">Логин</label><input id="login" name="login" value="" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="64"></div>
+      <div class="field"><label for="password">Пароль</label><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200"></div>
+      <button class="button primary big" type="submit">Войти</button>
+    </form>
+    <section class="demo-logins"><h2>Входы для показа</h2><dl><div><dt>Склад</dt><dd><code>sklad</code> <code>primer-sklad</code></dd></div><div><dt>Владелец</dt><dd><code>owner</code> <code>primer-owner</code></dd></div></dl></section>
+  </main>
+</body>
+</html>

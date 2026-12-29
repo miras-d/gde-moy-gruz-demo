@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Исправить груз 948 — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/cargos/48/">← Груз 948</a>
+      <h1>Исправить груз 948</h1>
+      
+      <form method="post" action="/staff/cargos/48/edit" class="stack" novalidate>
+        <input type="hidden" name="_csrf" value="">
+        
+  <div class="field">
+    <label for="f-number">Номер груза</label>
+    <input id="f-number" name="number" value="948" inputmode="numeric" autocomplete="off" maxlength="30" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-client_name">Имя</label>
+    <input id="f-client_name" name="client_name" value="Гульнара Абенова" autocomplete="off" maxlength="100" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-phone">Телефон</label>
+    <input id="f-phone" name="phone" value="+7 700 000 09 48" type="tel" autocomplete="off" maxlength="30" required aria-describedby="n-phone">
+    <p id="n-phone" class="field-hint">Поменяете телефон — старая ссылка перестанет открываться. Отправьте клиенту новую</p>
+  </div>
+        
+  <div class="field">
+    <label for="f-city">Город</label>
+    <select id="f-city" name="city">
+      
+      <option value="karaganda">Караганда</option><option value="astana" selected>Астана</option>
+    </select>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-places">Число мест</label>
+    <input id="f-places" name="places" value="1" inputmode="numeric" autocomplete="off" maxlength="4" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-price">К оплате за доставку, ₸</label>
+    <input id="f-price" name="price" value="2500" inputmode="numeric" autocomplete="off" maxlength="20" aria-describedby="n-price">
+    <p id="n-price" class="field-hint">Здесь исправляют опечатку. Цена выросла — нажмите «Новая цена» на странице груза, и клиент ответит сам</p>
+  </div>
+        <button class="button primary big" type="submit">Сохранить исправления</button>
+        
+      </form>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Рейс 215 — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/trips/">← Рейсы</a>
+      <div class="trip-layout">
+        <div class="trip-side">
+          <header class="trip-title">
+            <h1>Рейс 215</h1>
+            <p class="quiet">Volvo FH, 482 ABK 02. Выезд 29 декабря</p>
+            <p class="quiet">К оплате 41 500 ₸</p>
+            <p class="trip-status">Собираем</p>
+          </header>
+          <ul class="stops">
+            <li>
+              <b>Шымкент</b>
+              <span class="quiet">ждём 30 декабря</span>
+              
+              
+            </li></ul>
+          
+          <div class="alert"><p><b>Не загрузили 8 мест</b></p><p>1042 (4 из 5), 1043 (0 из 6), 1044 (0 из 1)</p></div><div class="trip-actions"><a class="button primary big" href="/gde-moy-gruz-demo/owner/staff/trips/20/load/">Погрузка по QR</a><p class="quiet">Загрузили 8 из 16 мест</p></div>
+          <div class="trip-actions"><a class="button big" href="/gde-moy-gruz-demo/owner/staff/trips/20/move/">Не влезло: перенести</a></div>
+          <div class="trip-actions">
+            <form method="post" action="/staff/trips/20/advance"><input type="hidden" name="_csrf" value=""><input type="hidden" name="short" value="8"><button class="button  big" name="step" value="loaded" type="submit">Погружен без 8 мест</button></form>
+            
+            <a class="button big" href="/gde-moy-gruz-demo/owner/staff/trips/20/delay/">Задержка</a>
+          </div>
+          
+          
+          <div class="trip-actions load">
+            
+            <a class="button " href="/gde-moy-gruz-demo/owner/staff/trips/20/import/">Загрузить список</a>
+            <a class="button " href="/gde-moy-gruz-demo/owner/staff/trips/20/cargos/new/">Добавить груз</a>
+            <a class="button" href="/gde-moy-gruz-demo/owner/staff/trips/20/labels/">Наклейки с QR</a><a class="button" href="/gde-moy-gruz-demo/owner/staff/trips/20/vedomost.xlsx" download>Ведомость Excel</a>
+            
+          </div>
+          <div class="last-action">
+    <p><span class="visually-hidden">Последнее действие: </span><b>Новая цена 14 000 ₸, груз 1041</b><br><span class="quiet">29 декабря, 21:35, Склад</span></p>
+    <form method="post" action="/staff/trips/20/undo"><input type="hidden" name="_csrf" value=""><input type="hidden" name="action" value="170"><button class="button" type="submit">Отменить</button></form>
+  </div>
+        </div>
+        <div class="trip-cargos">
+          
+          <section class="city-group">
+              <h2>Шымкент <span class="quiet">4 груза, 16 мест</span></h2>
+              <ul class="cargo-list"><li class="cargo-row" id="c91">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/91/">
+      <b>1041</b>
+      <span>Дамир Оспанов<span class="quiet">, 4 места</span></span>
+      <span class="quiet">К оплате 10 000 ₸</span>
+      
+      
+      
+      <span class="mark calm">Ждём ответа о цене</span>
+    </a>
+    <div class="row-actions">
+      
+      
+      <a class="button " href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%86%D0%B5%D0%BD%D0%B0%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%2C%20%D0%B3%D1%80%D1%83%D0%B7%201041%3A%2014%C2%A0000%C2%A0%E2%82%B8%20%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BE%2010%C2%A0000%C2%A0%E2%82%B8.%20%D0%9F%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0%3A%20%D0%B3%D1%80%D1%83%D0%B7%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D0%B5%D1%82%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%20%D0%BC%D0%B5%D1%81%D1%82%D0%B0%2C%20%D1%87%D0%B5%D0%BC%20%D0%B4%D1%83%D0%BC%D0%B0%D0%BB%D0%B8.%20%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5%20%D0%B8%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8C%D1%82%D0%B5%20%D0%BF%D0%BE%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FiB1GU28Z9LG3N29N9D9te_HQ" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/91/price/sent" data-number="1041" aria-label="WhatsApp о новой цене, груз 1041">WhatsApp</a>
+    </div>
+  </li><li class="cargo-row" id="c92">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/92/">
+      <b>1042</b>
+      <span>Ольга Ветрова<span class="quiet">, 5 мест</span></span>
+      <span class="quiet">К оплате 12 500 ₸</span>
+      
+      
+      
+      <span class="mark">Загрузили 4 из 5</span>
+    </a>
+    <div class="row-actions">
+      
+      
+      <a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201042%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D0%BB%D0%B8%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4.%20%D0%9E%D0%BD%20%D0%BF%D0%BE%D0%B5%D0%B4%D0%B5%D1%82%20%D0%B2%20%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%B6%D0%B4%D1%91%D0%BC%2030%C2%A0%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F.%20%D0%93%D0%B4%D0%B5%20%D0%B3%D1%80%D1%83%D0%B7%20%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FKcdPI8nYcCoRp30coeQe68B8" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/92/notify" data-with="" data-number="1042" aria-label="Написать в WhatsApp. Груз 1042">WhatsApp</a>
+    </div>
+  </li><li class="cargo-row" id="c93">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/93/">
+      <b>1043</b>
+      <span>Нурлан Беков<span class="quiet">, 6 мест</span></span>
+      <span class="quiet">К оплате 15 000 ₸</span>
+      
+      
+      
+      <span class="mark">Загрузили 0 из 6</span><span class="mark">Просит позвонить насчёт цены</span>
+    </a>
+    <div class="row-actions">
+      
+      
+      <a class="button " href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%86%D0%B5%D0%BD%D0%B0%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%2C%20%D0%B3%D1%80%D1%83%D0%B7%201043%3A%2021%C2%A0000%C2%A0%E2%82%B8%20%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%BE%2015%C2%A0000%C2%A0%E2%82%B8.%20%D0%9F%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0%3A%20%D0%B3%D1%80%D1%83%D0%B7%20%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BB%D1%81%D1%8F%20%D1%82%D1%8F%D0%B6%D0%B5%D0%BB%D0%B5%D0%B5%2C%20%D1%87%D0%B5%D0%BC%20%D0%B4%D1%83%D0%BC%D0%B0%D0%BB%D0%B8.%20%D0%97%D0%B0%D1%8F%D0%B2%D0%B8%D0%BB%D0%B8%20120%20%D0%BA%D0%B3%2C%20%D0%B2%D0%B7%D0%B2%D0%B5%D1%81%D0%B8%D0%BB%D0%B8%20170%20%D0%BA%D0%B3.%20%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%82%D0%B5%20%D0%B8%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8C%D1%82%D0%B5%20%D0%BF%D0%BE%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B5%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2F4z6uC8X_-HVEKQ76Z3n68EzZ" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/93/price/sent" data-number="1043" aria-label="WhatsApp о новой цене, груз 1043">WhatsApp</a>
+    </div>
+  </li><li class="cargo-row" id="c94">
+    <a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/94/">
+      <b>1044</b>
+      <span>Сауле Тлеуова<span class="quiet">, 1 место</span></span>
+      <span class="quiet">К оплате 4 000 ₸</span>
+      
+      
+      
+      <span class="mark">Загрузили 0 из 1</span><span class="mark calm">Согласен на новую цену</span>
+    </a>
+    <div class="row-actions">
+      
+      
+      <a class="button" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%93%D1%80%D1%83%D0%B7%201044%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D0%BB%D0%B8%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4.%20%D0%9E%D0%BD%20%D0%BF%D0%BE%D0%B5%D0%B4%D0%B5%D1%82%20%D0%B2%20%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%B6%D0%B4%D1%91%D0%BC%2030%C2%A0%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F.%20%D0%93%D0%B4%D0%B5%20%D0%B3%D1%80%D1%83%D0%B7%20%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81%3A%20https%3A%2F%2Fmiras-d.github.io%2Fgde-moy-gruz-demo%2Ft%2FTPcSSM0SOWGKtexjxAVQx5wN" target="_blank" rel="noopener noreferrer" data-notify="/staff/cargos/94/notify" data-with="" data-number="1044" aria-label="Написать в WhatsApp. Груз 1044">WhatsApp</a>
+    </div>
+  </li></ul>
+            </section>
+          <details class="block history"><summary>История</summary>
+    <ol><li><p>Груз 1041: новая цена 14 000 ₸ вместо 10 000 ₸. Причина: груз занимает больше места, чем думали</p><p class="quiet">29 декабря, 21:35, Склад</p></li><li><p>Груз 1043: клиент просит позвонить насчёт цены</p><p class="quiet">29 декабря, 21:35, клиент</p></li><li><p>Груз 1043: новая цена 21 000 ₸ вместо 15 000 ₸. Причина: груз оказался тяжелее, чем думали. Заявили 120 кг, взвесили 170 кг</p><p class="quiet">29 декабря, 18:35, Склад</p></li><li><p>Груз 1044: клиент согласился на 4 000 ₸</p><p class="quiet">29 декабря, 18:35, клиент</p></li><li><p>Груз 1044: новая цена 4 000 ₸ вместо 2 500 ₸. Причина: понадобилась упаковка</p><p class="quiet">29 декабря, 17:35, Склад</p></li><li><p>Загружено грузов: 4</p><p class="quiet">29 декабря, 03:35, Склад</p></li><li><p>Рейс создан</p><p class="quiet">29 декабря, 02:35, Склад</p></li></ol>
+  </details>
+        </div>
+      </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

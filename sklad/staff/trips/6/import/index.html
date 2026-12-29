@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Загрузить список — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="sklad"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/" aria-current="true">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/sklad/staff/trips/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Склад</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    
+    <a href="/gde-moy-gruz-demo/sklad/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/sklad/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    
+    
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/sklad/staff/trips/6/">← Рейс 201</a>
+      <h1>Загрузить список</h1>
+      <p>Файл Excel (.xlsx) или CSV, до 2 МБ. Колонки: номер груза, имя, телефон, город, число мест. Можно добавить колонку «К оплате» — сколько клиент должен за доставку.</p>
+      <p>Города этого рейса: Шымкент.</p>
+      <div class="alert" role="alert" data-upload-error hidden><p></p></div>
+      <div class="upload">
+        <input class="visually-hidden" type="file" id="file" accept=".xlsx,.csv,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" data-upload="/staff/trips/6/import">
+        <label class="button primary big" for="file" data-upload-label>Выбрать файл</label>
+      </div>
+      <section class="block photo-list" data-photo-list="/staff/trips/6/import-photo" data-ocr-worker="/assets/worker-entry-C9UNuyOJ.js?v=0.4.2" data-ocr-wasm="/assets/ort-wasm-simd-threaded.wasm?v=0.4.2" data-ocr-mjs="/assets/ort-wasm-simd-threaded.mjs?v=0.4.2" data-ocr-det="/assets/PP-OCRv5_mobile_det.tar?v=0.4.2" data-ocr-rec="/assets/cyrillic_PP-OCRv5_mobile_rec.tar?v=0.4.2" hidden>
+        <h2>Список на бумаге</h2>
+        <p>Сфотографируйте его, и сайт сам прочитает строки. Лучше всего читаются печатные списки. Рукописные — если почерк разборчивый.</p>
+        <div class="alert" role="alert" data-photo-error hidden><p></p></div>
+        <div class="upload">
+          <input class="visually-hidden" type="file" id="photo-list" accept="image/*">
+          <label class="button big" for="photo-list" data-photo-label>Сфотографировать список</label>
+        </div>
+        <div class="photo-wait" role="status" data-photo-wait hidden><progress></progress><p></p></div>
+        <p class="quiet">Снимайте сверху, чтобы список занял весь кадр. Фото читает ваш телефон, в чужие сервисы оно не уходит.</p>
+        
+      </section>
+      <p class="quiet">Сначала покажем, что прочитали, и отметим ошибки. Грузы попадут в рейс, когда вы нажмёте «Сохранить».</p>
+      <p><a class="link" href="/gde-moy-gruz-demo/sklad/staff/trips/6/sample.csv" download>Скачать пример на 40 грузов</a></p>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

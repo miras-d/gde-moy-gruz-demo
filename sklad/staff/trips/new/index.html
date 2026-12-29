@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Новый рейс — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="sklad"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/" aria-current="true">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/sklad/staff/trips/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Склад</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    
+    <a href="/gde-moy-gruz-demo/sklad/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/sklad/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    
+    
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/sklad/staff/trips/">← Рейсы</a>
+      <h1>Новый рейс</h1>
+      
+      <form method="post" action="/staff/trips" class="stack" data-new-trip novalidate>
+        <input type="hidden" name="_csrf" value="">
+        
+  <div class="field">
+    <label for="f-number">Номер рейса</label>
+    <input id="f-number" name="number" value="217" autocomplete="off" maxlength="30" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-depart_date">Дата выезда</label>
+    <input id="f-depart_date" name="depart_date" value="2026-12-29" type="date" required>
+    
+  </div>
+        
+  <div class="field">
+    <label for="f-vehicle">Машина</label>
+    <input id="f-vehicle" name="vehicle" value="" list="vehicles" autocomplete="off" maxlength="60" placeholder="Марка и госномер" required>
+    
+  </div>
+        <datalist id="vehicles"><option value="DAF XF, 731 KZT 02"></option><option value="Volvo FH, 482 ABK 02"></option><option value="MAN TGX, 905 YLN 02"></option></datalist>
+        <fieldset class="cities">
+          <legend>Города по порядку</legend>
+          <p class="field-hint" data-cities-hint>Нажимайте города по пути машины: первый, второй, третий. Даты прибытия посчитаем сами</p>
+          
+          <ol class="city-order" data-order></ol>
+          <div class="chips" data-chips><button type="button" class="chip" data-add="taraz" data-days="1">Тараз</button><button type="button" class="chip" data-add="shymkent" data-days="1">Шымкент</button><button type="button" class="chip" data-add="kyzylorda" data-days="2">Кызылорда</button><button type="button" class="chip" data-add="karaganda" data-days="2">Караганда</button><button type="button" class="chip" data-add="astana" data-days="3">Астана</button><button type="button" class="chip" data-add="pavlodar" data-days="3">Павлодар</button><button type="button" class="chip" data-add="semey" data-days="2">Семей</button><button type="button" class="chip" data-add="oskemen" data-days="3">Усть-Каменогорск</button><button type="button" class="chip" data-add="aktobe" data-days="3">Актобе</button><button type="button" class="chip" data-add="kostanay" data-days="4">Костанай</button></div>
+          <template data-item>
+  <li data-city="__id__">
+    <input type="hidden" name="cities" value="__id__">
+    <label for="d-__id__">__name__</label>
+    <input id="d-__id__" type="date" name="dates" value="" aria-label="Дата прибытия: __name__">
+    <button type="button" class="text-button" data-remove aria-label="Убрать город __name__">Убрать</button>
+  </li></template>
+        </fieldset>
+        <button class="button primary big" type="submit">Создать рейс</button>
+      </form>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

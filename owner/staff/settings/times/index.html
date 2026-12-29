@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Сроки в пути — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/" aria-current="page">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/settings/">← Настройки</a>
+      <h1>Сроки в пути</h1>
+      <p>Сайт сравнивает обещанный срок с тем, как рейсы ехали на самом деле. Новый срок встанет в новые рейсы, старые не поменяются.</p>
+      <section class="block city-times" id="shymkent">
+    <h2>Шымкент</h2>
+    <p><b>Обещаем 1 день, а за этот срок доехали 2 из 10 прошлых рейсов.</b> За 2 дня доехали 9 из 10 прошлых рейсов.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Если обещать</th><th class="num">Приедут вовремя</th><th><span class="visually-hidden">Пометка</span></th></tr></thead>
+      <tbody><tr><td>1 день</td><td class="num">20%</td><td class="quiet">сейчас</td></tr><tr class="pick"><td>2 дня</td><td class="num">90%</td><td class="quiet">советуем</td></tr><tr><td>3 дня</td><td class="num">100%</td><td class="quiet"></td></tr></tbody>
+    </table></div>
+    <p class="quiet small">По 10 рейсам, считаем от назначенного выезда. Проверка на прошлом, 5 рейсов: по совету сайта вовремя — 4, по обещанному сроку — 1.</p>
+    <form method="post" action="/staff/settings/times"><input type="hidden" name="_csrf" value=""><input type="hidden" name="city" value="shymkent"><button class="button primary big" name="days" value="2" type="submit">Ставить 2 дня</button></form>
+  </section><section class="block city-times" id="karaganda">
+    <h2>Караганда</h2>
+    <p><b>Срок верный: 2 дня.</b> За него доехали все 7 прошлых рейсов.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Если обещать</th><th class="num">Приедут вовремя</th><th><span class="visually-hidden">Пометка</span></th></tr></thead>
+      <tbody><tr><td>1 день</td><td class="num">14%</td><td class="quiet"></td></tr><tr class="pick"><td>2 дня</td><td class="num">100%</td><td class="quiet">сейчас</td></tr></tbody>
+    </table></div>
+    <p class="quiet small">По 7 рейсам, считаем от назначенного выезда.</p>
+    
+  </section><section class="block city-times" id="astana">
+    <h2>Астана</h2>
+    <p><b>Срок верный: 3 дня.</b> За него доехали все 6 прошлых рейсов.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Если обещать</th><th class="num">Приедут вовремя</th><th><span class="visually-hidden">Пометка</span></th></tr></thead>
+      <tbody><tr><td>2 дня</td><td class="num">17%</td><td class="quiet"></td></tr><tr class="pick"><td>3 дня</td><td class="num">100%</td><td class="quiet">сейчас</td></tr></tbody>
+    </table></div>
+    <p class="quiet small">По 6 рейсам, считаем от назначенного выезда.</p>
+    
+  </section>
+      <section class="block">
+        <h2>Пока мало рейсов</h2>
+        <p class="quiet">Совет появится, когда в город прибудет 5 рейсов</p>
+        <ul class="cargo-list"><li class="cargo-row"><p class="cargo-link"><b>Тараз</b><span class="quiet">Обещаем 1 день, прибыло рейсов: 3</span></p></li><li class="cargo-row"><p class="cargo-link"><b>Кызылорда</b><span class="quiet">Обещаем 2 дня, прибыло рейсов: 0</span></p></li><li class="cargo-row"><p class="cargo-link"><b>Павлодар</b><span class="quiet">Обещаем 3 дня, прибыло рейсов: 0</span></p></li><li class="cargo-row"><p class="cargo-link"><b>Семей</b><span class="quiet">Обещаем 2 дня, прибыло рейсов: 1</span></p></li><li class="cargo-row"><p class="cargo-link"><b>Усть-Каменогорск</b><span class="quiet">Обещаем 3 дня, прибыло рейсов: 1</span></p></li><li class="cargo-row"><p class="cargo-link"><b>Актобе</b><span class="quiet">Обещаем 3 дня, прибыло рейсов: 0</span></p></li><li class="cargo-row"><p class="cargo-link"><b>Костанай</b><span class="quiet">Обещаем 4 дня, прибыло рейсов: 0</span></p></li></ul>
+      </section>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

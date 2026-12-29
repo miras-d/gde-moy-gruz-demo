@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Рейсы — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main">
+      <div class="title-row"><h1>Рейсы</h1><a class="button primary" href="/gde-moy-gruz-demo/owner/staff/trips/new/">Новый рейс</a></div>
+      
+  <form class="search" role="search" action="/staff/trips">
+    <label class="visually-hidden" for="q">Найти груз по номеру, телефону или имени</label>
+    <input id="q" name="q" type="search" value="" placeholder="Номер или телефон" autocomplete="off" enterkeyhint="search">
+    <button class="button" type="submit">Найти</button>
+  </form>
+      
+      
+        <section class="block todo" aria-labelledby="todo-title">
+    <h2 id="todo-title">Что сделать сегодня</h2>
+    <ul class="cargo-list"><li class="cargo-row"><div class="cargo-link"><b>Груз 1043: клиент просит позвонить</b><span class="quiet">Новая цена 21 000 ₸ вместо 15 000 ₸. Шымкент, рейс 215.</span></div><div class="row-actions"><a class="button" href="/gde-moy-gruz-demo/owner/staff/cargos/93/#price" aria-label="Открыть: Груз 1043: клиент просит позвонить">Открыть</a></div></li><li class="cargo-row"><div class="cargo-link"><b>Ответить 2 клиентам в чате</b><span class="quiet">Автоответ передал вопрос вам. Дольше всех ждут с 29 декабря, 21:05.</span></div><div class="row-actions"><a class="button" href="/gde-moy-gruz-demo/owner/staff/chats/" aria-label="Ответить: Ответить 2 клиентам в чате">Ответить</a></div></li><li class="cargo-row"><div class="cargo-link"><b>Рейс 213: написать 12 клиентам</b><span class="quiet">Груз задерживается, есть новая дата.</span></div><div class="row-actions"><a class="button" href="/gde-moy-gruz-demo/owner/staff/trips/18/notify/" aria-label="Написать: Рейс 213: написать 12 клиентам">Написать</a></div></li></ul>
+    <details><summary>Ещё 3 дела</summary><ul class="cargo-list"><li class="cargo-row"><div class="cargo-link"><b>Рейс 214: написать 2 клиентам</b><span class="quiet">Груз прибыл, его можно забирать.</span></div><div class="row-actions"><a class="button" href="/gde-moy-gruz-demo/owner/staff/trips/19/notify/" aria-label="Написать: Рейс 214: написать 2 клиентам">Написать</a></div></li><li class="cargo-row"><div class="cargo-link"><b>Груз 1012 ищут уже 30 ч</b><span class="quiet">Усть-Каменогорск, рейс 212. Нашли — нажмите «Нашли».</span></div><div class="row-actions"><a class="button" href="/gde-moy-gruz-demo/owner/staff/cargos/62/" aria-label="Открыть: Груз 1012 ищут уже 30 ч">Открыть</a></div></li><li class="cargo-row"><div class="cargo-link"><b>Рейс 215 может опоздать в Шымкент</b><span class="quiet">Обещали 1 день. За этот срок доехали 2 из 10 прошлых рейсов.</span></div><div class="row-actions"><a class="button" href="/gde-moy-gruz-demo/owner/staff/trips/20/" aria-label="Открыть: Рейс 215 может опоздать в Шымкент">Открыть</a></div></li></ul></details>
+  </section>
+        <p><a class="link" href="/gde-moy-gruz-demo/owner/staff/telegram/">Присылать дела в Telegram</a></p>
+        <h2>Все рейсы в работе</h2>
+        <ul class="trip-list">
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/21/">
+    <span class="trip-number">216</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Собираем, нет грузов</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/20/">
+    <span class="trip-number">215</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Собираем, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/19/">
+    <span class="trip-number">214</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">В пути, 16 грузов</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/18/">
+    <span class="trip-number">213</span>
+    <span class="trip-info"><b>Тараз → Шымкент → Кызылорда</b><span class="quiet">В пути, 12 грузов</span><span class="mark">Задержка до 30 декабря</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/17/">
+    <span class="trip-number">212</span>
+    <span class="trip-info"><b>Семей → Усть-Каменогорск</b><span class="quiet">Прибыл, 12 грузов</span></span>
+  </a></li></ul>
+        <details class="block"><summary>Завершённые: 16</summary><ul class="trip-list">
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/16/">
+    <span class="trip-number">211</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/15/">
+    <span class="trip-number">210</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/14/">
+    <span class="trip-number">209</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/13/">
+    <span class="trip-number">208</span>
+    <span class="trip-info"><b>Тараз → Шымкент</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/12/">
+    <span class="trip-number">207</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/11/">
+    <span class="trip-number">206</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/10/">
+    <span class="trip-number">205</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/9/">
+    <span class="trip-number">204</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/8/">
+    <span class="trip-number">203</span>
+    <span class="trip-info"><b>Тараз → Шымкент</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/7/">
+    <span class="trip-number">202</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/6/">
+    <span class="trip-number">201</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/5/">
+    <span class="trip-number">200</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/4/">
+    <span class="trip-number">199</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/3/">
+    <span class="trip-number">198</span>
+    <span class="trip-info"><b>Тараз → Шымкент</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/2/">
+    <span class="trip-number">197</span>
+    <span class="trip-info"><b>Караганда → Астана</b><span class="quiet">Прибыл, 4 груза</span></span>
+  </a></li>
+  <li><a class="trip-card" href="/gde-moy-gruz-demo/owner/staff/trips/1/">
+    <span class="trip-number">196</span>
+    <span class="trip-info"><b>Шымкент</b><span class="quiet">Прибыл, 2 груза</span></span>
+  </a></li></ul></details></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

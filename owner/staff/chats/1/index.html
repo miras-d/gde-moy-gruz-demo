@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Руслан Токаев — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/" aria-current="page">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow">
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/chats/">← Чаты</a>
+      <header class="trip-title">
+        <h1>Руслан Токаев</h1>
+        <p class="quiet">+7 700 000 10 37</p>
+        
+        
+      </header>
+      <ul class="cargo-list"><li class="cargo-row"><a class="cargo-link" href="/gde-moy-gruz-demo/owner/staff/cargos/87/">
+  <b>1037</b>
+  <span class="quiet">В пути, Астана, ждём 30 декабря, к оплате 15 000 ₸</span>
+</a></li></ul>
+      <ol class="chat" data-live="chat"><li class="chat-day">Сегодня</li><li class="bubble client">
+      <p class="chat-text">Здравствуйте</p>
+      <p class="chat-meta">Руслан Токаев, 02:35</p>
+      
+    </li><li class="bubble bot">
+      <p class="chat-text">Здравствуйте! Это автоответ, Көш Карго.
+
+Спросите, где груз, сколько платить или где его забрать.
+
+Нужен человек — напишите «менеджер».</p>
+      <p class="chat-meta">Автоответ, 02:35</p>
+      
+    </li><li class="bubble client">
+      <p class="chat-text">когда приедет мой груз?</p>
+      <p class="chat-meta">Руслан Токаев, 02:36</p>
+      
+    </li><li class="bubble bot">
+      <p class="chat-text">Груз 1037 едет в Астану. Ждём 30 декабря. Где груз сейчас: <a href="https://miras-d.github.io/gde-moy-gruz-demo/t/51u1iSe1E3DuRIEushLppXlw" target="_blank" rel="noopener noreferrer">https://miras-d.github.io/gde-moy-gruz-demo/t/51u1iSe1E3DuRIEushLppXlw</a></p>
+      <p class="chat-meta">Автоответ, 02:36</p>
+      
+    </li><li class="bubble client">
+      <p class="chat-text">Спасибо!</p>
+      <p class="chat-meta">Руслан Токаев, 02:37</p>
+      
+    </li><li class="bubble bot" id="last">
+      <p class="chat-text">Пожалуйста! Будут вопросы — пишите сюда.</p>
+      <p class="chat-meta">Автоответ, 02:37</p>
+      
+    </li></ol>
+      <form method="post" action="/staff/chats/1/reply" class="stack"><input type="hidden" name="_csrf" value="">
+          <div class="field"><label for="f-text">Ваш ответ</label><textarea id="f-text" name="text" rows="3" maxlength="2000" required></textarea>
+          <p class="field-hint">Это пример: сообщение останется здесь и в WhatsApp не уйдёт</p></div>
+          <button class="button primary big" type="submit">Отправить</button></form>
+      
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>

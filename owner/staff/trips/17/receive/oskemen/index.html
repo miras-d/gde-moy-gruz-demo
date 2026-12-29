@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Приёмка: Усть-Каменогорск, рейс 212 — Көш Карго</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="csrf" content="">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/app.css?v=aaf3f11a72">
+  <link rel="stylesheet" href="/gde-moy-gruz-demo/assets/theme.css?v=c1d44d28f5">
+  <link rel="icon" href="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5">
+  
+  <script src="/gde-moy-gruz-demo/assets/staff.js?v=845c2dd6d8" defer></script>
+  <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="/gde-moy-gruz-demo/assets/demo.css"><script src="/gde-moy-gruz-demo/assets/demo.js" data-base="/gde-moy-gruz-demo" data-area="owner"></script></head>
+<body class="staff">
+  <nav class="demo-note" aria-label="Пример"><span>Пример, всё выдумано. Даты на 29 декабря. Смотреть как:</span> <a href="/gde-moy-gruz-demo/">клиент</a> <a href="/gde-moy-gruz-demo/sklad/staff/trips/">склад</a> <a href="/gde-moy-gruz-demo/owner/staff/today/" aria-current="true">владелец</a></nav>
+  
+  <header class="staff-head">
+    <a class="brand" href="/gde-moy-gruz-demo/owner/staff/today/"><img src="/gde-moy-gruz-demo/assets/logo.svg?v=daab2144d5" alt="" width="32" height="32"><span>Көш Карго</span></a>
+    <form method="post" action="/staff/logout"><input type="hidden" name="_csrf" value=""><span class="who">Владелец</span><button class="text-button" type="submit">Выйти</button></form>
+  </header>
+  <nav class="staff-nav" aria-label="Разделы">
+    <a href="/gde-moy-gruz-demo/owner/staff/today/">Сегодня</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/trips/" aria-current="page">Рейсы</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/chats/">Чаты<b class="count" aria-label="ждут ответа: 2">2</b></a>
+    <a href="/gde-moy-gruz-demo/owner/staff/money/">Деньги</a>
+    <a href="/gde-moy-gruz-demo/owner/staff/settings/">Настройки</a>
+    <form method="post" action="/staff/questions" data-question><input type="hidden" name="_csrf" value=""><button type="submit">+1 вопрос</button></form>
+  </nav>
+  <main class="staff-main"><div class="narrow" data-scan>
+      <a class="back" href="/gde-moy-gruz-demo/owner/staff/trips/17/">← Рейс 212</a>
+      <h1>Приёмка: Усть-Каменогорск</h1>
+      <p>Сканируйте наклейку на каждой коробке, когда её достают из машины.</p>
+      <div class="scan-camera" data-camera hidden><video data-video></video></div>
+      <div class="scan-result" role="status" data-scan-result hidden><b></b><p></p></div>
+      <div class="scan-buttons">
+        <button class="button primary big" type="button" data-camera-start hidden>Включить камеру</button>
+        <button class="button big" type="button" data-camera-light hidden>Фонарик</button>
+      </div>
+      <div class="upload" data-photo hidden>
+        <p class="quiet" data-photo-why></p>
+        <input class="visually-hidden" type="file" id="photo" accept="image/*" capture="environment">
+        <label class="button primary big" for="photo">Сфотографировать наклейку</label>
+      </div>
+      <form method="post" class="search" data-scan-form>
+        <input type="hidden" name="_csrf" value="">
+        <label class="visually-hidden" for="code">Номер груза или код с ручного сканера</label>
+        <input id="code" name="code" placeholder="Номер груза" autocomplete="off" enterkeyhint="done" maxlength="300">
+        <button class="button" type="submit">Отметить</button>
+      </form>
+      <div class="block" data-scan-list>
+    <div class="scan-total"><p><b>15</b> из 26 мест</p><progress max="26" value="15" aria-label="Приняли 15 из 26"></progress></div>
+    <section class="block"><h2>Осталось: 3 груза</h2><ul class="cargo-list"><li class="cargo-row" id="c59"><details data-row="59">
+    <summary><span class="cargo-link"><b>1009</b><span>Тимур Рахимов</span><span class="quiet"></span></span><span class="places-count">0 из 2</span></summary>
+    <form method="post"><input type="hidden" name="_csrf" value=""><input type="hidden" name="cargo" value="59"><p class="quiet">Отметьте коробки, которые видите. Нажмёте ещё раз — отметка снимется.</p>
+    <div class="chips places" role="group" aria-label="Места груза 1009"><button class="chip" name="place" value="1" type="submit" aria-pressed="false" aria-label="Место 1">1</button><button class="chip" name="place" value="2" type="submit" aria-pressed="false" aria-label="Место 2">2</button>
+      <button class="chip" name="all" value="1" type="submit">Все 2 места</button></div>
+    </form>
+    <p><a class="link" href="/gde-moy-gruz-demo/owner/staff/cargos/59/">Открыть груз</a></p>
+  </details></li><li class="cargo-row" id="c61"><details data-row="61">
+    <summary><span class="cargo-link"><b>1011</b><span>Павел Соколов</span><span class="quiet"></span></span><span class="places-count">0 из 4</span></summary>
+    <form method="post"><input type="hidden" name="_csrf" value=""><input type="hidden" name="cargo" value="61"><p class="quiet">Отметьте коробки, которые видите. Нажмёте ещё раз — отметка снимется.</p>
+    <div class="chips places" role="group" aria-label="Места груза 1011"><button class="chip" name="place" value="1" type="submit" aria-pressed="false" aria-label="Место 1">1</button><button class="chip" name="place" value="2" type="submit" aria-pressed="false" aria-label="Место 2">2</button><button class="chip" name="place" value="3" type="submit" aria-pressed="false" aria-label="Место 3">3</button><button class="chip" name="place" value="4" type="submit" aria-pressed="false" aria-label="Место 4">4</button>
+      <button class="chip" name="all" value="1" type="submit">Все 4 места</button></div>
+    </form>
+    <p><a class="link" href="/gde-moy-gruz-demo/owner/staff/cargos/61/">Открыть груз</a></p>
+  </details></li><li class="cargo-row" id="c62"><details data-row="62">
+    <summary><span class="cargo-link"><b>1012</b><span>Жанна Молдабекова</span><span class="quiet"></span></span><span class="places-count">0 из 5</span></summary>
+    <form method="post"><input type="hidden" name="_csrf" value=""><input type="hidden" name="cargo" value="62"><p class="quiet">Отметьте коробки, которые видите. Нажмёте ещё раз — отметка снимется.</p>
+    <div class="chips places" role="group" aria-label="Места груза 1012"><button class="chip" name="place" value="1" type="submit" aria-pressed="false" aria-label="Место 1">1</button><button class="chip" name="place" value="2" type="submit" aria-pressed="false" aria-label="Место 2">2</button><button class="chip" name="place" value="3" type="submit" aria-pressed="false" aria-label="Место 3">3</button><button class="chip" name="place" value="4" type="submit" aria-pressed="false" aria-label="Место 4">4</button><button class="chip" name="place" value="5" type="submit" aria-pressed="false" aria-label="Место 5">5</button>
+      <button class="chip" name="all" value="1" type="submit">Все 5 мест</button></div>
+    </form>
+    <p><a class="link" href="/gde-moy-gruz-demo/owner/staff/cargos/62/">Открыть груз</a></p>
+  </details></li></ul></section>
+    </div>
+    </div></main>
+  <div class="toast" role="status" data-toast hidden>
+    <p data-toast-text></p>
+    
+    <button type="button" class="toast-close" data-toast-close aria-label="Закрыть сообщение">×</button>
+  </div>
+</body>
+</html>
